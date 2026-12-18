@@ -10,12 +10,11 @@
     <img src="https://yuna0x0.com/88x31.webp" alt="yuna0x0">
   </a>
 </p>
-<h3 align="center">welcome to my profile :3</h3>
+<h3 align="center">welcome to my profile xoxo</h3>
 
 <p align="center">i'm a stupid teen interested in cs, cryptography and most things tech related～☆</p>
 
 <p align="center">
-  <strong><a href="https://yuna0x0.com">Website</a></strong> |
   <strong><a href="https://x.com/tgxrgl">Twitter</a></strong>
 </p>
 
