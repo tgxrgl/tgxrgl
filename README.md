@@ -12,7 +12,7 @@
 </p>
 <h3 align="center">welcome to my profile xoxo</h3>
 
-<p align="center">i'm a stupid teen interested in cs, cryptography and most things tech related～☆</p>
+<p align="center"> interested in cs, cryptography and most things tech related～☆ </p>
 
 <p align="center">
   <strong><a href="https://x.com/tgxrgl">Twitter</a></strong>
